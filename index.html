@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Ryōhō Skin — Stratégie d'acquisition Pinterest, Snapchat et TikTok : plan média, 13 créations publicitaires, scripts vidéo et calendrier de lancement sur 30 jours.">
+<meta name="theme-color" content="#ffeeda">
+<title>Ryōhō Skin — Stratégie d'acquisition Pinterest · Snapchat · TikTok</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --creme:#fdfdfd; --peche:#ffeeda; --peche-doux:#fff7ec;
+    --taupe:#7d6b5e; --taupe-fonce:#5e463a; --taupe-clair:#998273;
+    --sakura:#e3b7ae; --sakura-clair:#f9e5de; --sakura-fond:#fbf0ec;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{min-height:100%}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--creme);color:var(--taupe);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;color:var(--taupe-fonce);font-weight:600}
+  img,video{display:block;max-width:100%}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  section{padding:clamp(48px,8vw,72px) 0;content-visibility:auto;contain-intrinsic-size:auto 900px}
+  .kicker{display:inline-block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe-clair);font-weight:700;margin-bottom:12px}
+  h2{font-size:clamp(28px,6.5vw,44px);line-height:1.12;margin-bottom:16px}
+  h3{font-size:clamp(20px,5vw,24px);margin-bottom:10px}
+  p{margin-bottom:14px}
+  .lead{font-size:clamp(16px,4.2vw,18px)}
+  .soft{background:var(--peche-doux)}
+  .sakura-bg{background:var(--sakura-fond)}
+
+  /* ── HERO ── */
+  .hero{background:linear-gradient(160deg,var(--peche) 0%,var(--creme) 55%,var(--sakura-clair) 100%);padding:clamp(56px,10vw,90px) 0 clamp(48px,8vw,70px);text-align:center;position:relative;overflow:hidden}
+  .hero .logo{width:min(240px,62vw);height:auto;margin:0 auto clamp(22px,5vw,34px)}
+  .hero h1{font-size:clamp(32px,8.8vw,58px);line-height:1.08;margin-bottom:14px}
+  .hero .sub{font-size:clamp(16px,4.4vw,19px);max-width:660px;margin:0 auto 22px}
+  .pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .pill{background:#fff;border:1px solid var(--sakura);color:var(--taupe-fonce);border-radius:100px;padding:8px 16px;font-size:13.5px;font-weight:600}
+  .petale{position:absolute;font-size:24px;opacity:.35;pointer-events:none}
+
+  /* ── CARTES ── */
+  .cards{display:grid;grid-template-columns:1fr;gap:16px;margin-top:28px}
+  .card{background:#fff;border:1px solid var(--sakura-clair);border-radius:18px;padding:clamp(20px,5vw,28px);box-shadow:0 6px 24px rgba(125,107,94,.06)}
+  .card .emoji{font-size:28px;margin-bottom:10px;display:block}
+  .card h3{font-size:clamp(19px,5vw,22px)}
+  .card .role{font-size:13px;letter-spacing:.13em;text-transform:uppercase;color:var(--sakura);font-weight:700;margin-bottom:8px}
+  .card ul{list-style:none;margin-top:10px}
+  .card li{padding:7px 0 7px 24px;position:relative;font-size:15px}
+  .card li::before{content:"❀";position:absolute;left:0;color:var(--sakura)}
+  .badge-prio{display:inline-block;background:var(--taupe-fonce);color:#fff;border-radius:100px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;font-weight:700;margin-bottom:12px}
+
+  /* ── MIX 4 ÉTAPES ── */
+  .mix{display:grid;grid-template-columns:1fr;gap:14px;margin-top:26px}
+  .mix .etape{background:#fff;border-radius:16px;border:1px solid var(--sakura-clair);padding:20px;text-align:center}
+  .mix .num{width:38px;height:38px;border-radius:50%;background:var(--sakura);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+  .mix strong{color:var(--taupe-fonce);display:block;margin-bottom:6px;font-size:16px}
+  .mix span{font-size:14px}
+
+  /* ── BARRE BUDGET ── */
+  .budget{display:flex;border-radius:14px;overflow:hidden;margin:24px 0 8px;height:52px;box-shadow:0 4px 18px rgba(125,107,94,.10)}
+  .budget div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:clamp(11px,3vw,15px);text-align:center;padding:0 4px}
+  .b-pin{background:#c98a80;flex:0 0 40%}
+  .b-tt{background:var(--taupe);flex:0 0 40%}
+  .b-snap{background:var(--sakura);color:var(--taupe-fonce)!important;flex:0 0 20%}
+  .legende{font-size:13px;color:var(--taupe-clair)}
+
+  /* ── TABLEAUX : cartes empilées en mobile, vrai tableau ≥720px ── */
+  table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14.5px}
+  table,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tr{background:#fff;border:1px solid var(--sakura-clair);border-radius:16px;padding:14px 18px;margin-bottom:14px;box-shadow:0 4px 16px rgba(125,107,94,.06)}
+  td{padding:7px 0;border:0;vertical-align:top}
+  td strong{color:var(--taupe-fonce)}
+  td[data-label]::before{content:attr(data-label);display:block;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--sakura);margin-bottom:3px}
+  td.rh{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:600;color:var(--taupe-fonce);border-bottom:1px dashed var(--sakura-clair);padding-bottom:9px;margin-bottom:4px}
+
+  /* ── GALERIES : carrousel tactile mobile, grille desktop ── */
+  .galerie{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;padding:6px 20px 16px;margin:20px -20px 0;scrollbar-width:none}
+  .galerie::-webkit-scrollbar{display:none}
+  .visuel{flex:0 0 min(74vw,300px);scroll-snap-align:center;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--sakura-clair);box-shadow:0 6px 20px rgba(125,107,94,.08)}
+  .visuel img{width:100%;height:auto;background:var(--peche-doux)}
+  .v916{aspect-ratio:9/16;background:var(--peche-doux)}
+  .v916 video{width:100%;height:100%;object-fit:contain}
+  .cap{padding:12px 14px;font-size:13px;border-top:1px solid var(--sakura-clair)}
+  .cap strong{display:block;color:var(--taupe-fonce);font-size:13.5px;margin-bottom:2px}
+  .swipe{display:block;font-size:12.5px;color:var(--taupe-clair);text-align:center;margin-top:4px}
+
+  /* ── SCRIPTS TIKTOK ── */
+  .script{background:#fff;border:1px solid var(--sakura-clair);border-radius:18px;padding:clamp(20px,5vw,28px);margin-top:22px;box-shadow:0 6px 24px rgba(125,107,94,.06)}
+  .script h3{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:clamp(19px,5vw,24px)}
+  .tag{background:var(--sakura-clair);color:var(--taupe-fonce);font-family:'Inter';font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:100px;padding:4px 12px}
+  .timeline{margin-top:14px}
+  .tl{padding:12px 0;border-bottom:1px dashed var(--sakura-clair)}
+  .tl:last-child{border-bottom:none}
+  .tl .t{font-weight:700;color:var(--sakura);font-size:13px;margin-bottom:4px}
+  .tl em{color:var(--taupe-fonce);font-style:normal;font-weight:600}
+  .onscreen{display:inline-block;background:var(--peche);border-radius:8px;padding:2px 10px;font-size:13px;font-weight:600;color:var(--taupe-fonce);margin-top:6px}
+  .caption{margin-top:14px;font-size:14px}
+
+  /* ── NOTES ── */
+  .note{background:var(--peche);border-radius:14px;padding:18px 20px;font-size:14.5px;margin-top:22px;border-left:4px solid var(--sakura)}
+  .note strong{color:var(--taupe-fonce)}
+  .transparence{background:#fff;border:1px dashed var(--sakura);border-radius:14px;padding:16px 20px;font-size:13.5px;margin-top:26px;color:var(--taupe-clair)}
+  .transparence strong{color:var(--taupe-fonce)}
+
+  /* ── CALENDRIER ── */
+  .cal{display:grid;grid-template-columns:1fr;gap:14px;margin-top:26px}
+  .sem{background:#fff;border-radius:16px;border-top:5px solid var(--sakura);padding:20px;box-shadow:0 4px 18px rgba(125,107,94,.07)}
+  .sem h4{font-size:21px;margin-bottom:10px}
+  .sem ul{list-style:none}
+  .sem li{font-size:14px;padding:5px 0 5px 20px;position:relative}
+  .sem li::before{content:"→";position:absolute;left:0;color:var(--sakura);font-weight:700}
+  .etapes{list-style:none;margin-top:8px}
+  .etapes li{padding:8px 0 8px 28px;position:relative}
+  .etapes li::before{content:"🌸";position:absolute;left:0}
+
+  footer{background:var(--taupe-fonce);color:var(--sakura-clair);text-align:center;padding:36px 20px calc(36px + env(safe-area-inset-bottom));font-size:14px}
+  footer strong{color:#fff}
+
+  /* ── ≥720px ── */
+  @media (min-width:720px){
+    .cards{grid-template-columns:repeat(2,1fr);gap:20px}
+    .mix{grid-template-columns:repeat(2,1fr)}
+    .cal{grid-template-columns:repeat(2,1fr)}
+    .galerie{display:grid;overflow:visible;margin:26px 0 0;padding:0;gap:20px}
+    .g-pin{grid-template-columns:repeat(3,1fr)}
+    .g-snap{grid-template-columns:repeat(2,1fr)}
+    .visuel{flex:none}
+    .swipe{display:none}
+    table{display:table;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(125,107,94,.07)}
+    thead{display:table-header-group}
+    tbody{display:table-row-group}
+    tr{display:table-row;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;margin:0}
+    td{display:table-cell;width:auto;padding:13px 16px;border-bottom:1px solid var(--sakura-clair)}
+    tr:last-child td{border-bottom:none}
+    td[data-label]::before{content:none}
+    td.rh{font-family:'Inter',sans-serif;font-size:14.5px;font-weight:600;color:var(--taupe-fonce);border-bottom:1px solid var(--sakura-clair);padding:13px 16px;margin:0}
+    th{background:var(--taupe-fonce);color:#fff;text-align:left;padding:13px 16px;font-weight:600;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+    .tl{display:grid;grid-template-columns:96px 1fr;gap:14px}
+    .tl .t{margin-bottom:0;padding-top:2px}
+  }
+  /* ── ≥1000px ── */
+  @media (min-width:1000px){
+    .cards{grid-template-columns:repeat(3,1fr)}
+    .cards.duo{grid-template-columns:repeat(3,1fr)}
+    .mix{grid-template-columns:repeat(4,1fr)}
+    .cal{grid-template-columns:repeat(4,1fr)}
+    .g-pin{grid-template-columns:repeat(5,1fr)}
+    .g-snap{grid-template-columns:repeat(4,1fr)}
+  }
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- ══════════ HERO ══════════ -->
+<header class="hero">
+  <span class="petale" style="top:8%;left:6%">🌸</span>
+  <span class="petale" style="top:22%;right:9%">🌸</span>
+  <span class="petale" style="bottom:14%;left:12%">🌸</span>
+  <span class="petale" style="bottom:8%;right:16%">🌸</span>
+  <div class="wrap">
+    <img class="logo" src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/5331de3f-04a4-4ef4-bb63-5f622fb139d2.png" alt="Ryōhō Skin — Rituel Japonais" width="720" height="319" fetchpriority="high">
+    <h1>Faire rayonner Ryōhō Skin<br>sur 3 nouveaux canaux</h1>
+    <p class="sub">Stratégie d'acquisition <strong>Pinterest · Snapchat · TikTok</strong>, en complément de vos campagnes Meta déjà en place — avec les visuels publicitaires prêts à diffuser.</p>
+    <div class="pills">
+      <span class="pill">Budget de départ : 50 €/jour</span>
+      <span class="pill">Lancement progressif sur 30 jours</span>
+      <span class="pill">13 créations livrées</span>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════ EXECUTIVE SUMMARY ══════════ -->
+<section>
+  <div class="wrap">
+    <span class="kicker">L'essentiel en 2 minutes</span>
+    <h2>Pourquoi ces trois canaux, et pourquoi maintenant</h2>
+    <p class="lead">Vos campagnes Meta font déjà le travail de conversion. Ce que Meta ne capte pas, ce sont <strong>trois moments différents</strong> dans la décision d'achat de votre cliente — et c'est exactement ce que ce plan vient couvrir.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="emoji">📌</span>
+        <span class="badge-prio">Canal prioritaire</span>
+        <h3>Pinterest</h3>
+        <p class="role">Le moment où elle planifie</p>
+        <p>Sur Pinterest, votre cliente <em>cherche activement</em> des routines beauté, des idées cadeaux, des rituels. L'esthétique sakura de Ryōhō y est chez elle : vos épingles ne ressemblent pas à des publicités, elles ressemblent à ce qu'elle est venue chercher. Et une épingle continue de travailler pendant des mois.</p>
+      </div>
+      <div class="card">
+        <span class="emoji">🎬</span>
+        <h3>TikTok</h3>
+        <p class="role">Le moment où elle découvre</p>
+        <p>Le Masque LED est un produit <em>fait</em> pour la vidéo : il s'allume, il se porte, il change de couleur. TikTok est le canal où l'on montre le produit en usage réel, avec des vidéos au ton authentique — c'est là que se crée le volume de nouvelles clientes.</p>
+      </div>
+      <div class="card">
+        <span class="emoji">👻</span>
+        <h3>Snapchat</h3>
+        <p class="role">Le pari malin à petite mise</p>
+        <p>Snapchat permet de toucher les 18-34 ans à un coût d'affichage parmi les plus bas du marché. On y investit une petite part du budget pour tester des angles à moindre coût — si ça fonctionne, on augmente ; sinon, on aura appris pour trois fois rien.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:44px">La répartition de votre budget</h3>
+    <p>50 € par jour, répartis selon le potentiel de chaque canal pour votre marque :</p>
+    <div class="budget">
+      <div class="b-pin">Pinterest · 20 €/j</div>
+      <div class="b-tt">TikTok · 20 €/j</div>
+      <div class="b-snap">Snap · 10 €/j</div>
+    </div>
+    <p class="legende">Répartition en régime de croisière (à partir de la 2ᵉ semaine). Budget scalable ×2 à ×5 dès que les premiers résultats valident un canal.</p>
+
+    <div class="note"><strong>Ce que vous pouvez en attendre :</strong> le premier mois est un mois d'apprentissage — les plateformes calibrent leurs algorithmes et nous identifions les visuels gagnants. Les décisions sérieuses (augmenter, ajuster, couper) se prennent sur des données à 30 jours, pas à 7. C'est cette discipline qui protège votre budget.</div>
+  </div>
+</section>
+
+<!-- ══════════ MIX MEDIA ══════════ -->
+<section class="soft">
+  <div class="wrap">
+    <span class="kicker">Vue d'ensemble</span>
+    <h2>Comment les 4 canaux travaillent ensemble</h2>
+    <p class="lead">Chaque canal a un rôle précis dans le parcours de votre cliente. Aucun ne remplace l'autre — ils se passent le relais.</p>
+    <div class="mix">
+      <div class="etape"><div class="num">1</div><strong>TikTok &amp; Snapchat</strong><span>Elle découvre le masque LED en vidéo, comprend ce qu'il fait, retient la marque.</span></div>
+      <div class="etape"><div class="num">2</div><strong>Pinterest</strong><span>Elle planifie sa routine ou un cadeau, recherche « masque LED visage » et retrouve Ryōhō.</span></div>
+      <div class="etape"><div class="num">3</div><strong>Meta (déjà actif)</strong><span>Elle revoit la marque, les avis, l'offre — et passe commande.</span></div>
+      <div class="etape"><div class="num">4</div><strong>Votre boutique Shopify</strong><span>Tout le trafic converge vers le site ; chaque canal mesure ses ventes.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ STRATEGIE PAR CANAL ══════════ -->
+<section>
+  <div class="wrap">
+    <span class="kicker">Le plan, canal par canal</span>
+    <h2>Trois plateformes, trois logiques différentes</h2>
+
+    <div class="cards">
+      <div class="card">
+        <span class="badge-prio">Priorité n°1</span>
+        <h3>📌 Pinterest — l'actif qui dure</h3>
+        <ul>
+          <li><strong>2 campagnes</strong> : une campagne de ventes ciblée sur les recherches (« masque LED visage », « routine beauté japonaise », « idée cadeau beauté »…) et une campagne catalogue qui diffuse automatiquement vos produits.</li>
+          <li><strong>6 épingles verticales</strong> au style éditorial : le produit vit dans un rituel, pas dans une promo.</li>
+          <li><strong>Particularité à connaître</strong> : Pinterest convertit avec 1 à 4 semaines de délai. On juge ce canal à 30 jours — jamais avant.</li>
+          <li><strong>Budget</strong> : 20 €/jour.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>🎬 TikTok — le moteur de volume</h3>
+        <ul>
+          <li><strong>1 campagne automatisée</strong> (Smart+) avec 3 à 5 vidéos en rotation, renouvelées chaque semaine — sur TikTok, une vidéo « s'use » en 7 à 10 jours.</li>
+          <li><strong>Format roi : la vidéo authentique</strong> — une femme qui utilise vraiment le masque, une voix off française, des sous-titres. Les 3 scripts sont prêts (plus bas).</li>
+          <li><strong>Indicateur clé</strong> : le taux d'accroche à 3 secondes. Une vidéo qui ne retient pas dans les 3 premières secondes est remplacée.</li>
+          <li><strong>Budget</strong> : 20 €/jour.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>👻 Snapchat — le test économique</h3>
+        <ul>
+          <li><strong>1 campagne d'achat</strong> en ciblage large femmes 18-34, avec 4 visuels plein écran au message ultra-direct.</li>
+          <li><strong>Angle privilégié</strong> : le prix — « une séance en institut coûte 40 à 80 €, le masque est illimité à la maison ». Un argument qui parle fort à cette audience.</li>
+          <li><strong>Règle de protection du budget</strong> : si le canal dépense l'équivalent de 3 paniers moyens sans générer de vente, on coupe.</li>
+          <li><strong>Budget</strong> : 10 €/jour (introduit en semaine 2).</li>
+        </ul>
+      </div>
+    </div>
+
+    <table>
+      <thead><tr><th></th><th>Pinterest</th><th>Snapchat</th><th>TikTok</th></tr></thead>
+      <tbody>
+      <tr><td class="rh">Rôle</td><td data-label="Pinterest">Capter l'intention, construire un actif durable</td><td data-label="Snapchat">Toucher les jeunes à petit prix</td><td data-label="TikTok">Faire découvrir en masse, démontrer</td></tr>
+      <tr><td class="rh">Budget / jour</td><td data-label="Pinterest">20 €</td><td data-label="Snapchat">10 €</td><td data-label="TikTok">20 €</td></tr>
+      <tr><td class="rh">Créations fournies</td><td data-label="Pinterest">5 épingles verticales</td><td data-label="Snapchat">4 visuels plein écran</td><td data-label="TikTok">3 scripts vidéo + images clés + 2 clips</td></tr>
+      <tr><td class="rh">Rythme de renouvellement</td><td data-label="Pinterest">Mensuel</td><td data-label="Snapchat">Mensuel</td><td data-label="TikTok">Hebdomadaire</td></tr>
+      <tr><td class="rh">Quand juger les ventes</td><td data-label="Pinterest">À 30 jours</td><td data-label="Snapchat">À 7 jours</td><td data-label="TikTok">À 7 jours</td></tr>
+      <tr><td class="rh">Coût cible par vente*</td><td data-label="Pinterest">≤ 30 €</td><td data-label="Snapchat">≤ 35 €</td><td data-label="TikTok">≤ 35 €</td></tr>
+      </tbody>
+    </table>
+    <p class="legende">*Hypothèse de travail posée sur votre panier moyen (89-120 €) — ces seuils seront recalés ensemble avec votre marge réelle dès la première quinzaine.</p>
+  </div>
+</section>
+
+<!-- ══════════ GALERIE PINTEREST ══════════ -->
+<section class="sakura-bg">
+  <div class="wrap">
+    <span class="kicker">Vos créations · Pinterest</span>
+    <h2>5 épingles prêtes à diffuser</h2>
+    <p class="lead">Format vertical natif Pinterest (2:3). L'esthétique reste inspirationnelle — c'est ce qui fait cliquer sur cette plateforme.</p>
+    <div class="galerie g-pin">
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/9896419e-7e64-4e87-9e45-59a6c0d1c69f.png" alt="Épingle Le Rituel LED Japonais" width="900" height="1355" loading="lazy" decoding="async"><div class="cap"><strong>Le Rituel LED Japonais</strong>Angle « univers de marque » — l'épingle signature.</div></div>
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/71548301-ad1b-459e-9bf2-f1ebf27f66ee.png" alt="Épingle Masque LED 7 couleurs" width="900" height="1355" loading="lazy" decoding="async"><div class="cap"><strong>Masque LED — 7 couleurs</strong>Angle « produit + prix » : 89,90 € au lieu de 149 €.</div></div>
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/690183ef-ed5b-42d5-a177-aacb7ce92203.png" alt="Épingle résultats mesurés" width="900" height="1355" loading="lazy" decoding="async"><div class="cap"><strong>Résultats mesurés</strong>Angle « preuve » : +34 % hydratation, −31 % sébum, +16 % élasticité.</div></div>
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/6bbff6bb-9a6b-465b-a588-59dd4530a95f.png" alt="Épingle Votre institut à la maison" width="900" height="1355" loading="lazy" decoding="async"><div class="cap"><strong>« Votre institut. À la maison. »</strong>Angle « promesse » — le message central de la marque.</div></div>
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/7a11659e-8ef9-4089-ae76-404c34a24564.png" alt="Épingle coffret Glow Pro" width="900" height="1355" loading="lazy" decoding="async"><div class="cap"><strong>Glow Pro — Le Rituel Complet</strong>Angle « panier élevé » : le best-seller à 119,90 €.</div></div>
+    </div>
+    <span class="swipe">← Faites défiler pour voir les 5 épingles →</span>
+
+    <table>
+      <thead><tr><th>Épingle</th><th>Titre (max 100 car.)</th><th>Description d'épingle</th></tr></thead>
+      <tbody>
+      <tr><td class="rh">Rituel</td><td data-label="Titre">Le rituel LED japonais qui transforme votre routine</td><td data-label="Description">Luminothérapie professionnelle à domicile : 180 LED, 7 couleurs, sans UV. Une peau plus lisse et plus ferme, sans institut. Découvrez le rituel Ryōhō Skin.</td></tr>
+      <tr><td class="rh">Produit</td><td data-label="Titre">Masque LED visage 7 couleurs — 89,90 € au lieu de 149 €</td><td data-label="Description">La luminothérapie des instituts, en illimité chez vous. 180 LED, sans UV, 7 programmes de lumière. Résultats visibles, rituel simple.</td></tr>
+      <tr><td class="rh">Résultats</td><td data-label="Titre">+34 % d'hydratation en 14 jours : la luminothérapie mesurée</td><td data-label="Description">Des résultats mesurés : +34 % d'hydratation, −31 % de sébum, +16 % d'élasticité. Noté 4,8/5 par nos clientes. Le rituel japonais Ryōhō Skin.</td></tr>
+      <tr><td class="rh">Promesse</td><td data-label="Titre">Votre institut de beauté, à la maison</td><td data-label="Description">Une séance LED en institut coûte 40 à 80 €. Le masque Ryōhō, c'est des séances illimitées à la maison pour 89,90 €. Rituel japonais, résultats visibles.</td></tr>
+      <tr><td class="rh">Coffret</td><td data-label="Titre">Glow Pro : le rituel complet en 4 soins — best-seller</td><td data-label="Description">Masque LED + exfoliant + masque peel-off + ice roller : le rituel japonais complet à 119,90 €. L'idée cadeau beauté qui fait vraiment plaisir.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ══════════ GALERIE SNAPCHAT ══════════ -->
+<section>
+  <div class="wrap">
+    <span class="kicker">Vos créations · Snapchat</span>
+    <h2>4 visuels plein écran, lisibles en 1 seconde</h2>
+    <p class="lead">Sur Snapchat, on swipe vite : chaque visuel porte un seul message, en très grand.</p>
+    <div class="galerie g-snap">
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/8393e06c-5da5-42ce-a26a-39bc76683831.png" alt="Snap offre -40%" width="900" height="1592" loading="lazy" decoding="async"><div class="cap"><strong>L'offre</strong>−40 % : 89,90 € au lieu de 149 €.</div></div>
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/3e44a5b9-12d9-4886-b109-1be2878aa919.png" alt="Snap comparaison institut" width="900" height="1592" loading="lazy" decoding="async"><div class="cap"><strong>Le calcul</strong>1 séance institut = 40-80 € · Ryōhō = illimité.</div></div>
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/d0eb9bd7-61a0-481b-b222-e4125f4d0f10.png" alt="Snap preuve sociale" width="900" height="1592" loading="lazy" decoding="async"><div class="cap"><strong>La preuve</strong>93 % des clientes voient une différence · 4,8/5.</div></div>
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/0a6fe719-9f10-4a4e-b80d-0231b12cccba.png" alt="Snap rituel complet chiffres" width="900" height="1592" loading="lazy" decoding="async"><div class="cap"><strong>Le rituel qui transforme</strong>Le coffret Glow Pro entouré de ses résultats mesurés.</div></div>
+    </div>
+    <span class="swipe">← Faites défiler pour voir les 4 visuels →</span>
+
+    <table>
+      <thead><tr><th>Visuel</th><th>Headline (34 car. max)</th><th>Bouton d'action</th></tr></thead>
+      <tbody>
+      <tr><td class="rh">L'offre</td><td data-label="Headline">−40 % sur le Masque LED Visage</td><td data-label="Bouton">Acheter</td></tr>
+      <tr><td class="rh">Le calcul</td><td data-label="Headline">L'institut illimité, à la maison</td><td data-label="Bouton">En profiter</td></tr>
+      <tr><td class="rh">La preuve</td><td data-label="Headline">93 % voient une différence</td><td data-label="Bouton">Essayer</td></tr>
+      <tr><td class="rh">Le rituel</td><td data-label="Headline">Glow Pro : le rituel complet</td><td data-label="Bouton">Découvrir</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ══════════ TIKTOK ══════════ -->
+<section class="soft">
+  <div class="wrap">
+    <span class="kicker">Vos créations · TikTok</span>
+    <h2>3 scripts vidéo + les images déjà tournées</h2>
+    <p class="lead">Sur TikTok, seule la vidéo au ton authentique fonctionne. Voici les 3 scripts complets, avec leurs images clés générées et 2 clips de démonstration prêts à monter.</p>
+
+    <div class="galerie g-snap">
+      <div class="visuel"><div class="v916"><video controls muted playsinline preload="none" width="720" height="1280" poster="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/28b1aa54-af4d-4801-8e1a-f8f00799a586.png" src="https://d8j0ntlcm91z4.cloudfront.net/user_39X5wvIDGCbhCKA50USSNonfXMv/hf_20260712_112125_14c5d8b9-95dd-4b3e-bb2b-165231394c2e.mp4"></video></div><div class="cap"><strong>Clip 1 — La séance du soir</strong>Le masque passe du rouge au cyan pendant sa détente. Le plan d'ouverture des scripts 1 et 2.</div></div>
+      <div class="visuel"><div class="v916"><video controls muted playsinline preload="none" width="720" height="1280" poster="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/4ad679ea-44ab-4e8b-9fff-a2ef73f8c93e.png" src="https://d8j0ntlcm91z4.cloudfront.net/user_39X5wvIDGCbhCKA50USSNonfXMv/hf_20260712_112139_088035df-b54a-4d9b-a9bb-79bb96cae0df.mp4"></video></div><div class="cap"><strong>Clip 2 — Les 7 couleurs</strong>Le cycle des couleurs de luminothérapie en gros plan — le plan « démo produit ».</div></div>
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/ec19f1d0-8da0-4fec-82a2-25ed77000023.png" alt="Image clé script 2" width="900" height="1612" loading="lazy" decoding="async"><div class="cap"><strong>Image clé — « Jour 1 »</strong>L'ouverture du script « Je teste pendant 14 jours ».</div></div>
+      <div class="visuel"><img src="https://upload.higgsfield.ai/user_39X5wvIDGCbhCKA50USSNonfXMv/dba02258-9a7a-4495-b2fa-bbb646e6ba1d.png" alt="Image clé script 3" width="900" height="1612" loading="lazy" decoding="async"><div class="cap"><strong>Image clé — Le rituel complet</strong>L'ouverture du script « 3 raisons » avec les produits Glow Pro.</div></div>
+    </div>
+    <span class="swipe">← Faites défiler : 2 clips + 2 images clés →</span>
+
+    <div class="script">
+      <h3>Script 1 · « L'institut ferme à 19h. Pas le mien. » <span class="tag">Angle prix</span></h3>
+      <div class="timeline">
+        <div class="tl"><div class="t">0-2 s · Hook</div><div class="c">Salon dans la pénombre, le masque s'allume en rouge sur son visage (clip 1).<br><span class="onscreen">POV : t'as plus besoin de réserver en institut</span></div></div>
+        <div class="tl"><div class="t">2-8 s</div><div class="c">Elle s'installe dans le canapé, thé à la main. <em>Voix off :</em> « Une séance LED en institut, c'est entre 40 et 80 €. Le mien, je l'ai payé une fois. »</div></div>
+        <div class="tl"><div class="t">8-15 s</div><div class="c">Gros plan sur les couleurs qui changent (clip 2). <em>Voix off :</em> « 7 couleurs, 180 LED, sans UV. Le rouge pour la fermeté, le bleu pour les imperfections. »</div></div>
+        <div class="tl"><div class="t">15-22 s</div><div class="c">Elle retire le masque, touche sa joue, sourit. <em>Voix off :</em> « 10 minutes le soir devant ma série, et ma peau est visiblement plus lisse. »</div></div>
+        <div class="tl"><div class="t">22-25 s · CTA</div><div class="c">Packshot du masque + prix. <em>Voix off :</em> « Il est à 89,90 € au lieu de 149 en ce moment — lien en bio. »<br><span class="onscreen">−40 % en ce moment 🌸</span></div></div>
+      </div>
+      <p class="caption"><strong>Caption :</strong> Mon institut est ouvert 24h/24 maintenant 🌸 #skincare #masqueled #luminotherapie #routinebeaute #ryohoskin</p>
+    </div>
+
+    <div class="script">
+      <h3>Script 2 · « Je teste le masque LED pendant 14 jours » <span class="tag">Angle résultats</span></h3>
+      <div class="timeline">
+        <div class="tl"><div class="t">0-2 s · Hook</div><div class="c">Salle de bain lumineuse, elle tient le masque devant le miroir (image clé « Jour 1 »).<br><span class="onscreen">Je teste ce masque LED pendant 14 jours — jour 1</span></div></div>
+        <div class="tl"><div class="t">2-10 s</div><div class="c">Elle enfile le masque, s'installe. <em>Voix off :</em> « Franchement, j'y croyais moyen. Mais une séance en institut coûte le prix d'un resto, alors j'ai voulu vérifier. »</div></div>
+        <div class="tl"><div class="t">10-18 s</div><div class="c">Enchaînement rapide « Jour 3 · Jour 7 · Jour 14 » (texte à l'écran), séances du soir. <em>Voix off :</em> « 10 minutes par jour. À J14 : +34 % d'hydratation mesurée. Ma peau accroche la lumière. »</div></div>
+        <div class="tl"><div class="t">18-25 s · CTA</div><div class="c">Face caméra sans masque, peau nette, lumière naturelle. <em>Voix off :</em> « 93 % des clientes voient une différence. Honnêtement… je comprends pourquoi. Lien en bio. »<br><span class="onscreen">Jour 14 ✔ · 4,8/5</span></div></div>
+      </div>
+      <p class="caption"><strong>Caption :</strong> Verdict après 14 jours 👀🌸 #glowup #skincareroutine #masqueled #avantapres #jebeauty</p>
+    </div>
+
+    <div class="script">
+      <h3>Script 3 · « 3 raisons pour lesquelles j'ai arrêté l'institut » <span class="tag">Angle liste</span></h3>
+      <div class="timeline">
+        <div class="tl"><div class="t">0-2 s · Hook</div><div class="c">POV : ses mains tiennent le masque allumé au-dessus du rituel complet (image clé « rituel »).<br><span class="onscreen">3 raisons pour lesquelles j'ai annulé mon abonnement institut</span></div></div>
+        <div class="tl"><div class="t">2-8 s · Raison 1</div><div class="c"><em>Voix off :</em> « Le prix. Une séance LED : 40 à 80 €. Ce masque : illimité, pour 89,90 €. » <span class="onscreen">1 · Le prix 💸</span></div></div>
+        <div class="tl"><div class="t">8-14 s · Raison 2</div><div class="c"><em>Voix off :</em> « Le temps. 10 minutes chez moi, en pyjama, pendant ma série. Zéro trajet, zéro rendez-vous. » <span class="onscreen">2 · Le temps ⏱</span></div></div>
+        <div class="tl"><div class="t">14-20 s · Raison 3</div><div class="c"><em>Voix off :</em> « Les résultats. Mesurés : +16 % d'élasticité, −31 % de sébum. Et je complète avec le rituel Glow Pro. » <span class="onscreen">3 · Les résultats 📈</span></div></div>
+        <div class="tl"><div class="t">20-25 s · CTA</div><div class="c">Flat lay du coffret Glow Pro. <em>Voix off :</em> « Le rituel complet est à 119,90 € — lien en bio. »<br><span class="onscreen">Glow Pro · Best-seller 🌸</span></div></div>
+      </div>
+      <p class="caption"><strong>Caption :</strong> Désolée pas désolée 🙈🌸 #institut #skincaretips #masqueledvisage #routinesoin #beautytech</p>
+    </div>
+
+    <div class="note"><strong>Comment tourner ces vidéos :</strong> les clips et images clés fournis servent de plans de coupe et d'ouvertures. Pour la voix off et les plans face caméra, une seule créatrice UGC (ou vous-même) suffit — comptez une demi-journée de tournage smartphone pour les 3 vidéos. Nous pouvons aussi générer des variantes des plans manquants à la demande.</div>
+  </div>
+</section>
+
+<!-- ══════════ KPI & REPORTING ══════════ -->
+<section>
+  <div class="wrap">
+    <span class="kicker">Pilotage</span>
+    <h2>Ce que nous mesurons, et ce que vous verrez</h2>
+    <p class="lead">Chaque canal a son indicateur de vérité. Vous recevez un point simple chaque semaine — sans jargon, avec les décisions prises et pourquoi.</p>
+    <table>
+      <thead><tr><th>Canal</th><th>On surveille surtout…</th><th>Décision type</th></tr></thead>
+      <tbody>
+      <tr><td class="rh">Pinterest</td><td data-label="On surveille surtout…">Le coût par vente <em>à 30 jours</em>, le taux de clic et les enregistrements d'épingles (signal d'achat futur unique à Pinterest).</td><td data-label="Décision type">On ne coupe jamais avant J30 — les ventes Pinterest arrivent en différé. On renforce les épingles les plus enregistrées.</td></tr>
+      <tr><td class="rh">Snapchat</td><td data-label="On surveille surtout…">Uniquement le coût par vente. Les clics y sont nombreux mais peu engagés : seul l'achat compte.</td><td data-label="Décision type">Si le canal dépense ~270 € (3 paniers moyens) sans vente → on coupe et on réalloue vers le gagnant.</td></tr>
+      <tr><td class="rh">TikTok</td><td data-label="On surveille surtout…">Le taux d'accroche à 3 secondes (une vidéo doit retenir ≥ 25-30 % des vues), puis le coût par vente.</td><td data-label="Décision type">Vidéo sous 20 % d'accroche → remplacée sous 48 h. Vidéo gagnante → budget +20 à 30 % tous les 2 jours.</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Votre reporting :</strong> un récap hebdomadaire (dépense, ventes, coût par vente par canal, décisions) + un bilan complet à 30 jours avec la recommandation de scaling.</p>
+  </div>
+</section>
+
+<!-- ══════════ CALENDRIER ══════════ -->
+<section class="sakura-bg">
+  <div class="wrap">
+    <span class="kicker">Lancement</span>
+    <h2>Les 30 premiers jours</h2>
+    <p class="lead">Un démarrage volontairement progressif : concentrer le budget sur deux canaux la première semaine aide les algorithmes à apprendre plus vite.</p>
+    <div class="cal">
+      <div class="sem"><h4>Semaine 1</h4><ul><li>Installation des outils de mesure (Pinterest, TikTok, Snap) sur votre Shopify</li><li>Connexion du catalogue produits à Pinterest</li><li>Lancement Pinterest + TikTok (25 € + 25 €/j)</li><li>Aucune décision — les algorithmes apprennent</li></ul></div>
+      <div class="sem"><h4>Semaine 2</h4><ul><li>Lancement Snapchat → répartition 20/20/10</li><li>Premier renouvellement des vidéos TikTok</li><li>Remplacement des vidéos qui n'accrochent pas</li></ul></div>
+      <div class="sem"><h4>Semaine 3</h4><ul><li>Première lecture des ventes TikTok &amp; Snapchat</li><li>Ajustements de budget entre les visuels</li><li>Pinterest : lecture des signaux (clics, enregistrements) uniquement</li></ul></div>
+      <div class="sem"><h4>Semaine 4</h4><ul><li>Bilan complet à 30 jours, Pinterest inclus</li><li>Décision de scaling sur le canal gagnant (×2 possible)</li><li>Production du lot de créations du mois 2</li></ul></div>
+    </div>
+
+    <h3 style="margin-top:40px">Prochaines étapes de votre côté</h3>
+    <p>Trois choses simples, et nous nous occupons du reste :</p>
+    <ul class="etapes">
+      <li>Nous donner accès (ou valider la création) des comptes publicitaires Pinterest, TikTok et Snapchat.</li>
+      <li>Valider les 13 créations de cette présentation (un simple « ok » par visuel suffit).</li>
+      <li>Si possible : nous transmettre 2-3 vraies photos avant/après de clientes (avec leur accord) — c'est le format le plus puissant qui existe, et il ne peut venir que de vraies clientes.</li>
+    </ul>
+
+    <div class="transparence"><strong>Transparence &amp; conformité.</strong> Les visuels de cette présentation sont produits par IA à partir de vos packshots officiels — chaque prix et chaque chiffre affiché provient exclusivement de vos données (89,90 € / 149 € / 119,90 € / +34 % hydratation / −31 % sébum / +16 % élasticité / 4,8/5 / 93 %). Aucune mention presse ni témoignage nominatif n'est utilisé tant qu'ils ne sont pas réels. Les allégations restent cosmétiques et mesurées (« aide à », « visiblement ») — jamais médicales. Hypothèses posées en attendant vos données : coûts cibles par vente calés sur le panier moyen (à affiner avec votre marge), audience Snapchat testée sur les 18-34 ans.</div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Webfly</strong> · Production créative &amp; acquisition — Ryōhō Skin, juillet 2026</p>
+  <p style="margin-top:6px;opacity:.8">Stratégie Pinterest · Snapchat · TikTok, en complément du dispositif Meta existant.</p>
+</footer>
+
+</body>
+</html>
